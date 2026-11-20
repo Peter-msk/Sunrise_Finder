@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sunrise Finder VWorld Map</title>
+  <link rel="stylesheet" href="map.css" />
+  <script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+</head>
+<body>
+  <div id="toolbar">
+    <div class="title-line">
+      <strong>VWorld 지도</strong>
+      <span id="statusText">지도 초기화 대기</span>
+    </div>
+    <div class="toolbar-actions">
+      <button type="button" onclick="SunriseFinderMap.setMapType('BASE')">일반</button>
+      <button type="button" onclick="SunriseFinderMap.setMapType('SATELLITE')">위성</button>
+      <button type="button" onclick="SunriseFinderMap.setMapType('HYBRID')">하이브리드</button>
+      <button type="button" onclick="SunriseFinderMap.fitBounds()">전체</button>
+    </div>
+  </div>
+  <div id="main"><div id="map"><div class="placeholder"><h2>VWorld 지도 초기화 중</h2><p>OpenLayers와 VWorld 타일을 준비하고 있습니다.</p></div></div></div>
+  <div id="popup" class="ol-popup"></div>
+  <script src="map_contracts.js"></script>
+  <script src="map.js"></script>
+</body>
+</html>
